@@ -35,7 +35,7 @@ numereishon = estimate_num_colorings(g, q)
 print(numereishon)
 print("\nTotal num of configs\n")
 denominereishon = big(q)^k
-print(denominereishon)
+print(BigFloat(denominereishon))
 print("\nRatio:\n")
 print(numereishon/denominereishon)
 
